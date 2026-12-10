@@ -3,560 +3,294 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vaibhav Lad | Data Science Student | Portfolio</title>
+    <title>Vaibhav Lad | Aspiring AI Engineer</title>
+    <meta name="description" content="Vaibhav Lad – Final-year Data Science Engineering student from Kolhapur, India. Aspiring AI Engineer skilled in Python, OCR, LLM integration, SQL and FastAPI.">
+    <meta name="theme-color" content="#070b16">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Navigation Bar -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <a href="#home"><span class="logo-accent">V</span>L</a>
-            </div>
-            <ul class="nav-menu">
-                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
-                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
-                <li class="nav-item"><a href="#education" class="nav-link">Education</a></li>
-                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
-                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
-                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="scroll-progress" id="progress" aria-hidden="true"></div>
+<div class="bg-grid" aria-hidden="true"></div>
+<div class="orb orb-1" aria-hidden="true"></div>
+<div class="orb orb-2" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+    <div class="wrap nav-inner">
+        <a href="#home" class="brand" aria-label="Vaibhav Lad – home"><span>VL</span></a>
+        <nav aria-label="Primary">
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
-            <div class="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
+        </nav>
+        <a href="#contact" class="btn btn-sm btn-ghost nav-cta">Hire me</a>
+        <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+    </div>
+</header>
+
+<main id="main">
+<!-- HERO -->
+<section id="home" class="hero">
+    <div class="wrap hero-grid">
+        <div class="hero-copy reveal">
+            <p class="eyebrow"><span class="dot"></span> Open to AI Intern / entry-level AI Engineer roles</p>
+            <h1>Vaibhav <span class="grad">Lad</span></h1>
+            <p class="role">AI Intern <i>|</i> Aspiring AI Engineer</p>
+            <p class="lead">Final-year Data Science Engineering student building working AI and data applications in Python, from OCR document processing and LLM integration to SQL-backed software.</p>
+            <div class="cta-row">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="assets/Vaibhav_Lad_AI_Intern_Resume.pdf" class="btn btn-ghost" download>Download Resume</a>
+                <a href="#contact" class="btn btn-link">Contact me →</a>
             </div>
+            <ul class="hero-meta">
+                <li><strong data-count="3">3</strong><span>projects created</span></li>
+                <li><strong>3</strong><span>experience and certification programs completed</span></li>
+                <li><strong>2027</strong><span>B.Tech graduation</span></li>
+            </ul>
         </div>
-    </nav>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <h1 class="hero-title">
-                <span class="hero-name">Vaibhav Lad</span>
-                <span class="hero-subtitle">Data Science Student | Aspiring Data Analyst</span>
-            </h1>
-            <p class="hero-tagline">Transforming raw data into actionable insights through data-driven problem solving</p>
-            <div class="social-icons">
-                <a href="https://github.com/vaibhavlaad" target="_blank" title="GitHub" class="social-icon">
-                    <i class="fab fa-github"></i>
-                </a>
-                <a href="https://linkedin.com" target="_blank" title="LinkedIn" class="social-icon">
-                    <i class="fab fa-linkedin"></i>
-                </a>
-                <a href="https://codechef.com" target="_blank" title="CodeChef" class="social-icon">
-                    <i class="fas fa-code"></i>
-                </a>
-                <a href="mailto:ladvaibhav9977@gmail.com" title="Email" class="social-icon">
-                    <i class="fas fa-envelope"></i>
-                </a>
-            </div>
-            <a href="#projects" class="cta-button">Explore My Work</a>
+        <!-- Portrait -->
+        <div class="hero-visual reveal">
+            <img src="assets/Vaibhav-college.jpg" alt="Vaibhav Lad at D.Y. Patil School of Engineering and Management" width="100%" style="display:block;width:100%;max-width:390px;height:500px;margin-inline:auto;object-fit:cover;object-position:center 28%;border-radius:24px;border:1px solid rgba(255,255,255,.12);box-shadow:0 40px 90px -40px rgba(80,100,255,.6);">
         </div>
-        <div class="hero-background"></div>
-    </section>
+    </div>
+    <a href="#about" class="scroll-hint" aria-label="Scroll to About"><span></span></a>
+</section>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <div class="about-content">
-                <p class="about-text">
-                    I'm a passionate Data Science student with a strong foundation in Python, SQL, and Machine Learning. 
-                    I specialize in transforming complex datasets into meaningful insights using advanced analytics and visualization techniques. 
-                    With expertise in data preprocessing, exploratory data analysis, and building predictive models, I'm driven by the challenge of solving real-world problems through data.
-                </p>
-                <p class="about-text">
-                    My journey in data science has equipped me with hands-on experience in ETL processes, statistical analysis, database management, and business intelligence tools. 
-                    I'm committed to continuous learning and staying updated with the latest trends in data science and analytics.
-                </p>
+<!-- ABOUT -->
+<section id="about" class="section">
+    <div class="wrap">
+        <header class="sec-head reveal"><p class="kicker">01 · About</p><h2>Curious about data, driven by <span class="grad">real problems</span></h2></header>
+        <div class="about-grid">
+            <div class="reveal">
+                <p>I'm pursuing a B.Tech in Data Science Engineering at D.Y. Patil School of Engineering and Management, Kolhapur (2024–2027), building on a Diploma in Computer Engineering at Dr. D.Y. Patil Polytechnic (2020–2023).</p>
+                <p>I build working AI and data applications in Python, with experience in OCR-based document processing, rule-based plus LLM analysis and SQL-backed software. I'm seeking an AI Intern role where I can prepare data, develop and test AI models and integrate AI features into applications.</p>
             </div>
+            <ul class="facts reveal">
+                <li class="glass"><span>Based in</span><b>Kolhapur, Maharashtra, India</b></li>
+                <li class="glass"><span>Focus</span><b>AI Applications · Machine Learning · Data Engineering</b></li>
+                <li class="glass"><span>Looking for</span><b>AI Intern / entry-level AI Engineer roles</b></li>
+                <li class="glass"><span>Strengths</span><b>Python · OCR · LLM Integration · SQL · FastAPI</b></li>
+            </ul>
         </div>
-    </section>
+    </div>
+</section>
 
-    <!-- Education Section -->
-    <section id="education" class="education">
-        <div class="container">
-            <h2 class="section-title">Education</h2>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-marker">
-                        <i class="fas fa-graduation-cap"></i>
-                    </div>
-                    <div class="timeline-content">
-                        <div class="education-header">
-                            <div>
-                                <h3>B.Tech in Data Science Engineering</h3>
-                                <p class="institute">
-                                    <i class="fas fa-university"></i> DY Patil School of Engineering & Management, Kolhapur
-                                </p>
-                            </div>
-                            <span class="education-badge">Current</span>
-                        </div>
-                        <p class="duration">
-                            <i class="fas fa-calendar-alt"></i> 2024 – 2027 (3 Years)
-                        </p>
-                        <p class="description">Pursuing a specialized degree in Data Science Engineering with focus on modern analytics and AI technologies.</p>
-                        <div class="education-highlights">
-                            <p class="highlights-title">Key Focus Areas:</p>
-                            <ul class="highlights-list">
-                                <li><span class="highlight-icon">→</span> Machine Learning & Deep Learning</li>
-                                <li><span class="highlight-icon">→</span> Advanced Data Analytics & Visualization</li>
-                                <li><span class="highlight-icon">→</span> Database Management Systems</li>
-                                <li><span class="highlight-icon">→</span> Statistical Analysis & Probability</li>
-                            </ul>
-                        </div>
-                        <div class="education-skills">
-                            <span class="skill-tag">Python</span>
-                            <span class="skill-tag">SQL</span>
-                            <span class="skill-tag">Machine Learning</span>
-                            <span class="skill-tag">Data Analysis</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-marker">
-                        <i class="fas fa-book"></i>
-                    </div>
-                    <div class="timeline-content">
-                        <div class="education-header">
-                            <div>
-                                <h3>Diploma in Computer Engineering</h3>
-                                <p class="institute">
-                                    <i class="fas fa-school"></i> DR DY Patil Polytechnic, Kolhapur
-                                </p>
-                            </div>
-                            <span class="education-badge completed">Completed</span>
-                        </div>
-                        <p class="duration">
-                            <i class="fas fa-calendar-alt"></i> 2020 – 2023 (3 Years)
-                        </p>
-                        <p class="description">Successfully completed a comprehensive 3-year diploma program with strong foundation in computer science and engineering principles.</p>
-                        <div class="education-highlights">
-                            <p class="highlights-title">Key Focus Areas:</p>
-                            <ul class="highlights-list">
-                                <li><span class="highlight-icon">→</span> Computer Programming Fundamentals</li>
-                                <li><span class="highlight-icon">→</span> Database Management & SQL</li>
-                                <li><span class="highlight-icon">→</span> Web Development Basics</li>
-                                <li><span class="highlight-icon">→</span> Data Structures & Algorithms</li>
-                            </ul>
-                        </div>
-                        <div class="education-skills">
-                            <span class="skill-tag">C++</span>
-                            <span class="skill-tag">Database Design</span>
-                            <span class="skill-tag">HTML/CSS</span>
-                            <span class="skill-tag">Networking</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
+<!-- SKILLS -->
+<section id="skills" class="section">
+    <div class="wrap">
+        <header class="sec-head reveal"><p class="kicker">02 · Technical Skills</p><h2>A toolkit built around <span class="grad">AI applications</span></h2></header>
+        <div class="skills-grid">
+            <article class="glass card reveal"><h3><i class="ico">⌨</i> Programming</h3><ul class="tags"><li>Python</li><li>SQL</li></ul></article>
+            <article class="glass card reveal"><h3><i class="ico">🧠</i> AI &amp; Machine Learning</h3><ul class="tags"><li>Machine Learning</li><li>Feature Engineering</li><li>OCR</li><li>LLM Integration</li></ul></article>
+            <article class="glass card reveal"><h3><i class="ico">📊</i> Data Visualization</h3><ul class="tags"><li>Power BI</li><li>Excel</li></ul></article>
+            <article class="glass card reveal"><h3><i class="ico">🗄</i> Databases</h3><ul class="tags"><li>PostgreSQL</li><li>MySQL</li><li>NoSQL</li><li>DBMS</li></ul></article>
+            <article class="glass card reveal"><h3><i class="ico">⚙</i> Data &amp; Statistics</h3><ul class="tags"><li>Statistics</li></ul></article>
+            <article class="glass card reveal"><h3><i class="ico">🛠</i> Tools &amp; Frameworks</h3><ul class="tags"><li>FastAPI</li><li>React</li><li>Docker</li><li>Jupyter Notebook</li><li>Google Colab</li><li>GitHub</li><li>Claude</li></ul></article>
         </div>
-    </section>
+    </div>
+</section>
 
-      <!-- Additional Skills Section -->
-    <section id="all-skills" class="all-skills">
-        <div class="container">
-            <h2 class="section-title">Skills & Expertise</h2>
-            
-            <div class="skills-dashboard">
-                <!-- Technical Skills Section -->
-                <div class="skills-grid-container">
-                    <div class="skills-category-header">
-                        <div class="category-icon-wrapper">
-                            <i class="fas fa-laptop-code"></i>
-                        </div>
-                        <div class="category-info">
-                            <h3>Technical Skills</h3>
-                            <p>Core Competencies</p>
-                        </div>
-                    </div>
-                    
-                    <div class="skills-items-grid">
-                        <div class="skill-item-card">
-                            <i class="fas fa-database"></i>
-                            <h4>SQL</h4>
-                            <span class="proficiency-badge expert">Expert</span>
-                        </div>
-                        <div class="skill-item-card">
-                            <i class="fab fa-python"></i>
-                            <h4>Python</h4>
-                            <span class="proficiency-badge expert">Expert</span>
-                        </div>
-                        <div class="skill-item-card">
-                            <i class="fas fa-chart-line"></i>
-                            <h4>Data Analytics</h4>
-                            <span class="proficiency-badge advanced">Advanced</span>
-                        </div>
-                        <div class="skill-item-card">
-                            <i class="fas fa-chart-pie"></i>
-                            <h4>Data Visualization</h4>
-                            <span class="proficiency-badge advanced">Advanced</span>
-                        </div>
-                        <div class="skill-item-card">
-                            <i class="fas fa-chart-bar"></i>
-                            <h4>Power BI</h4>
-                            <span class="proficiency-badge advanced">Advanced</span>
-                        </div>
-                        <div class="skill-item-card">
-                            <i class="fas fa-calculator"></i>
-                            <h4>Statistics</h4>
-                            <span class="proficiency-badge advanced">Advanced</span>
-                        </div>
-                        <div class="skill-item-card">
-                            <i class="fas fa-cube"></i>
-                            <h4>DBMS</h4>
-                            <span class="proficiency-badge advanced">Advanced</span>
-                        </div>
-                        <div class="skill-item-card">
-                            <i class="fas fa-layer-group"></i>
-                            <h4>NoSQL</h4>
-                            <span class="proficiency-badge advanced">Advanced</span>
-                        </div>
-                        <div class="skill-item-card">
-                            <i class="fas fa-brain"></i>
-                            <h4>Machine Learning</h4>
-                            <span class="proficiency-badge intermediate">Intermediate</span>
-                        </div>
-                    </div>
+<!-- EXPERIENCE -->
+<section id="experience" class="section">
+    <div class="wrap">
+        <header class="sec-head reveal"><p class="kicker">03 · Experience &amp; Certifications</p><h2>Hands-on <span class="grad">business simulations</span></h2></header>
+        <ol class="timeline">
+            <li class="tl-item reveal">
+                <span class="tl-dot"></span>
+                <div class="glass card">
+                    <div class="tl-head"><h3>Tata Group – GenAI Powered Data Analytics</h3><time>July 2026</time></div>
+                    <p class="muted">Virtual Job Simulation · Forage · <a href="https://www.theforage.com/completion-certificates/ifobHAoMjQs9s6bKS/gMTdCXwDdLYoXZ3wG_ifobHAoMjQs9s6bKS_6a42a04be84ee3d8845adae9_1783009499263_completion_certificate.pdf" target="_blank" rel="noopener">View certificate</a></p>
+                    <ul class="bullets">
+                        <li>Conducted exploratory data analysis and customer risk profiling using real-world business scenarios.</li>
+                        <li>Built an AI-powered delinquency prediction approach for debt collection optimization.</li>
+                        <li>Designed an AI-driven collections strategy with responsible AI practices and business impact in mind.</li>
+                    </ul>
                 </div>
+            </li>
+            <li class="tl-item reveal">
+                <span class="tl-dot"></span>
+                <div class="glass card">
+                    <div class="tl-head"><h3>Deloitte – Data Analytics</h3><time>June 2026</time></div>
+                    <p class="muted">Virtual Experience Program · Forage · <a href="https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_6a42a04be84ee3d8845adae9_1782755603983_completion_certificate.pdf" target="_blank" rel="noopener">View certificate</a></p>
+                    <ul class="bullets">
+                        <li>Performed data analysis on business datasets to identify trends and generate actionable insights.</li>
+                        <li>Applied forensic technology concepts to investigate and interpret data.</li>
+                    </ul>
+                </div>
+            </li>
+            <li class="tl-item reveal">
+                <span class="tl-dot"></span>
+                <div class="glass card">
+                    <div class="tl-head"><h3>Microsoft Learn – Get Started Building with Power BI</h3><time>February 2026</time></div>
+                    <p class="muted">Certification / learning path · <a href="https://learn.microsoft.com/api/achievements/share/en-us/VaibhavLad-3121/PGY3XFX4?sharingId=37D1A8D449FFB064" target="_blank" rel="noopener">View certificate</a></p>
+                </div>
+            </li>
+        </ol>
+    </div>
+</section>
 
-                <!-- Tools & Technologies Section -->
-                <div class="skills-grid-container">
-                    <div class="skills-category-header">
-                        <div class="category-icon-wrapper">
-                            <i class="fas fa-toolbox"></i>
-                        </div>
-                        <div class="category-info">
-                            <h3>Tools & Technologies</h3>
-                            <p>Development Platforms</p>
-                        </div>
-                    </div>
-                    
-                    <div class="skills-items-grid">
-                        <div class="skill-item-card">
-                            <i class="fas fa-chart-bar"></i>
-                            <h4>Power BI</h4>
-                            <span class="proficiency-badge expert">Expert</span>
-                        </div>
-                        <div class="skill-item-card">
-                            <i class="fas fa-file-excel"></i>
-                            <h4>Excel</h4>
-                            <span class="proficiency-badge expert">Expert</span>
-                        </div>
-                        <div class="skill-item-card">
-                            <i class="fas fa-database"></i>
-                            <h4>MySQL</h4>
-                            <span class="proficiency-badge advanced">Advanced</span>
-                        </div>
-                        <div class="skill-item-card">
-                            <i class="fas fa-file-word"></i>
-                            <h4>MS Word</h4>
-                            <span class="proficiency-badge advanced">Advanced</span>
-                        </div>
-                        <div class="skill-item-card">
-                            <i class="fas fa-book"></i>
-                            <h4>Jupyter</h4>
-                            <span class="proficiency-badge expert">Expert</span>
-                        </div>
-                        <div class="skill-item-card">
-                            <i class="fas fa-cloud"></i>
-                            <h4>Google Colab</h4>
-                            <span class="proficiency-badge advanced">Advanced</span>
-                        </div>
-                        <div class="skill-item-card">
-                            <i class="fab fa-git"></i>
-                            <h4>Git</h4>
-                            <span class="proficiency-badge advanced">Advanced</span>
-                        </div>
-                        <div class="skill-item-card">
-                            <i class="fab fa-github"></i>
-                            <h4>GitHub</h4>
-                            <span class="proficiency-badge advanced">Advanced</span>
-                        </div>
-                        <div class="skill-item-card">
-                            <i class="fas fa-chart-area"></i>
-                            <h4>Tableau</h4>
-                            <span class="proficiency-badge intermediate">Intermediate</span>
-                        </div>
-                    </div>
+<!-- PROJECTS -->
+<section id="projects" class="section">
+    <div class="wrap">
+        <header class="sec-head reveal"><p class="kicker">04 · Featured Projects</p><h2>From raw data to <span class="grad">real-world impact</span></h2></header>
+        <article class="glass project reveal">
+            <div class="project-body">
+                <p class="muted"><span class="badge done">Completed</span> Accounting software · September 2026</p>
+                <h3>Lernova Books</h3>
+                <p class="project-sub">Local-first accounting, billing, inventory and GST application for a notebook manufacturer.</p>
+                <ul class="bullets">
+                    <li>Built with a FastAPI backend and React interface, using SQLite by default and PostgreSQL as an optional database.</li>
+                    <li>Covers quotations, sales and purchase bills, stock, production runs, journals and financial reports.</li>
+                    <li>Includes GST calculations, GSTR reports, ITC reconciliation, e-invoice/e-way bill exports and compliance reminders.</li>
+                    <li>Uses local OCR for bill scanning with a review step before accounting entries are saved.</li>
+                    <li>Adds role-based access, audit history, printable bills, backups and an English/Hindi/Marathi bookkeeping assistant.</li>
+                    <li>Includes seven smoke-test scripts plus a regression test script.</li>
+                </ul>
+                <ul class="tags"><li>Python</li><li>FastAPI</li><li>React</li><li>SQLite</li><li>PostgreSQL</li><li>OCR</li><li>GST</li></ul>
+                <div class="cta-row">
+                    <a href="https://github.com/vaibhavlaad/Billing-System-For-Notebook-Manufacturer" target="_blank" rel="noopener" class="btn btn-primary">View on GitHub</a>
                 </div>
             </div>
+            <div class="project-visual" aria-hidden="true">
+                <img src="https://opengraph.githubassets.com/1/vaibhavlaad/Billing-System-For-Notebook-Manufacturer" alt="Lernova Books GitHub repository preview" loading="lazy" width="100%">
+                <ol class="flow">
+                    <li><b>1</b> Billing workflow <small>quotations · invoices · returns</small></li>
+                    <li><b>2</b> Local OCR scanner <small>review before saving</small></li>
+                    <li><b>3</b> GST &amp; compliance <small>GSTR · ITC · e-invoice</small></li>
+                    <li><b>4</b> Inventory &amp; production <small>batches · BOM · job work</small></li>
+                    <li><b>5</b> Accounting &amp; reports <small>journals · reconciliation</small></li>
+                    <li><b>6</b> Bookkeeping assistant <small>English · Hindi · Marathi</small></li>
+                </ol>
+            </div>
+        </article>
+
+        <article class="glass project reveal">
+            <div class="project-body">
+                <p class="muted">Mini project · February 2026</p>
+                <h3>Customer Shopping Behaviour Analysis</h3>
+                <ul class="bullets">
+                    <li>Analyzed more than <strong>3,900</strong> customer transaction records.</li>
+                    <li>Used Python and SQL for data cleaning, preprocessing, feature engineering and exploratory data analysis.</li>
+                    <li>Used PostgreSQL queries to investigate purchasing patterns, revenue trends, product performance, customer segments and subscription trends.</li>
+                    <li>Created an interactive Power BI dashboard to visualize KPIs and generate business insights.</li>
+                </ul>
+                <ul class="tags"><li>Python</li><li>SQL</li><li>PostgreSQL</li><li>Power BI</li><li>EDA</li></ul>
+                <div class="cta-row">
+                    <a href="https://github.com/vaibhavlaad/Customer-Shopping-Behavior-Analysis-" target="_blank" rel="noopener" class="btn btn-primary">View on GitHub</a>
+                    <a href="dashboard/customer-shopping.html" target="_blank" rel="noopener" class="btn btn-ghost">Interactive Dashboard ↗</a>
+                </div>
+            </div>
+            <a class="project-visual dash-preview" href="dashboard/customer-shopping.html" target="_blank" rel="noopener" aria-label="Open the interactive Customer Shopping Behavior dashboard">
+                <div class="preview-frame"><iframe src="dashboard/customer-shopping.html" title="Dashboard preview" loading="lazy" tabindex="-1" scrolling="no"></iframe></div>
+                <span class="preview-cta">Open interactive dashboard ↗</span>
+            </a>
+        </article>
+
+        <article class="glass project project-wip reveal">
+            <div class="project-body">
+                <p class="muted"><span class="badge done">Completed</span> Final-year B.Tech project · 2026</p>
+                <h3>HealthWise AI</h3>
+                <p class="project-sub">AI-assisted hospital management system for health-report analysis, doctor review and patient history tracking.</p>
+                <ul class="bullets">
+                    <li>Supports five roles: Admin, Doctor, Hospital Employee, Patient and Pharmacy staff, with role-based access and an audit log.</li>
+                    <li>Processes medical lab and imaging reports, ECGs, discharge summaries and other clinical documents from PDF, image or text; rejects non-medical files.</li>
+                    <li>Extracts report content using PDF text extraction or Tesseract OCR, then compares lab values with ranges from the report using deterministic rules.</li>
+                    <li>Optional LLM assistance only rewrites explanations behind a safety filter; it does not determine results, and the system works without an LLM.</li>
+                    <li>Routes analyzed reports to doctor review; doctors add notes, recommendations and prescriptions, while pharmacy staff track dispensing.</li>
+                    <li>Includes report history, comparisons, trends and dashboards, backed by 106 automated tests.</li>
+                </ul>
+                <ul class="tags"><li>Python</li><li>FastAPI</li><li>React</li><li>SQLAlchemy</li><li>PostgreSQL</li><li>Tesseract OCR</li><li>Docker</li><li>JWT</li><li>Recharts</li></ul>
+                <p class="muted small">Educational analysis only – not a diagnostic system.</p>
+                <div class="cta-row">
+                    <a href="https://github.com/NoobVaibhav/Health-Wise-AI" target="_blank" rel="noopener" class="btn btn-ghost">View on GitHub</a>
+                </div>
+            </div>
+            <div class="project-visual" aria-hidden="true">
+                <img src="https://opengraph.githubassets.com/1/NoobVaibhav/Health-Wise-AI" alt="HealthWise AI GitHub repository preview" loading="lazy" width="100%">
+                <ol class="flow">
+                    <li><b>1</b> Five-role hospital system <small>Admin · Doctor · Employee · Patient · Pharmacy</small></li>
+                    <li><b>2</b> Upload medical report <small>PDF · image · text</small></li>
+                    <li><b>3</b> Extract report data <small>PDF text · OCR</small></li>
+                    <li><b>4</b> Compare lab values <small>deterministic range rules</small></li>
+                    <li><b>5</b> Doctor review <small>notes · advice · prescriptions</small></li>
+                    <li><b>6</b> Patient history <small>trends · pharmacy status</small></li>
+                </ol>
+            </div>
+        </article>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="section">
+    <div class="wrap">
+        <header class="sec-head reveal"><p class="kicker">05 · Education</p><h2>Academic <span class="grad">foundation</span></h2></header>
+        <div class="edu-grid">
+            <article class="glass card reveal">
+                <span class="badge">In progress</span>
+                <h3>B.Tech – Data Science Engineering</h3>
+                <p class="muted">D.Y. Patil School of Engineering and Management, Kolhapur</p>
+                <p class="years">2024 – 2027</p>
+                <p>Building skills in Python, machine learning, deep learning, OCR, LLM integration, SQL and NoSQL databases, statistics, business intelligence with Power BI, and data visualization.</p>
+            </article>
+            <article class="glass card reveal">
+                <span class="badge done">Completed</span>
+                <h3>Diploma – Computer Engineering</h3>
+                <p class="muted">Dr. D.Y. Patil Polytechnic, Kolhapur</p>
+                <p class="years">2020 – 2023</p>
+                <p>Foundation in programming, DBMS, computer networks and operating systems, with software and database projects.</p>
+            </article>
         </div>
-    </section>
+    </div>
+</section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="skills">
-        <div class="container">
-            <h2 class="section-title">Technical Skills</h2>
-            
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h3>Programming & Analytics</h3>
-                    <div class="skill-list">
-                        <div class="skill-item">
-                            <span class="skill-name">Python</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" style="width: 90%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">SQL</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" style="width: 85%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Data Analytics</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" style="width: 80%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Machine Learning</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" style="width: 80%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Statistics</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" style="width: 75%"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <h3>Databases & Tools</h3>
-                    <div class="skill-list">
-                        <div class="skill-item">
-                            <span class="skill-name">DBMS & NoSQL</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" style="width: 80%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Power BI</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" style="width: 85%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Data Visualization</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" style="width: 80%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Excel</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" style="width: 85%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Git & GitHub</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" style="width: 80%"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+<!-- CONTACT -->
+<section id="contact" class="section">
+    <div class="wrap">
+        <header class="sec-head reveal"><p class="kicker">06 · Contact</p><h2>Let's <span class="grad">work together</span></h2></header>
+        <div class="contact-grid">
+            <div class="reveal">
+                <p class="lead-sm">I'm open to AI Intern and entry-level AI Engineer opportunities. The quickest way to reach me is email.</p>
+                <ul class="contact-list">
+                    <li class="glass"><span>Email</span><a href="mailto:ladvaibhav9977@gmail.com">ladvaibhav9977@gmail.com</a></li>
+                    <li class="glass"><span>Phone</span><a href="tel:+917249557472">+91 7249557472</a></li>
+                    <li class="glass"><span>Location</span><b>Kolhapur, Maharashtra, India</b></li>
+                </ul>
+                <ul class="profiles">
+                    <li><a href="https://github.com/vaibhavlaad" target="_blank" rel="noopener">GitHub</a></li>
+                    <li><a href="https://www.linkedin.com/in/vaibhav-lad-4025a01bb" target="_blank" rel="noopener">LinkedIn</a></li>
+                    <li><a href="https://vaibhavlaad.github.io/Portfolio/" target="_blank" rel="noopener">Portfolio</a></li>
+                    <li><a href="https://www.codechef.com/users/vaibhavlad" target="_blank" rel="noopener">CodeChef</a></li>
+                </ul>
             </div>
-
-      
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <h2 class="section-title">Featured Projects</h2>
-            
-            <div class="projects-grid">
-                <!-- Project 1 -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <h3>Customer Shopping Behaviour Analysis</h3>
-                        <p class="project-date">02/03/26 – 10/03/26</p>
-                    </div>
-                    <p class="project-description">
-                        Analyzed 3,900+ customer transaction records using Python and SQL to uncover purchasing patterns, revenue trends, and behavioral insights. Performed data cleaning, preprocessing, feature engineering, and EDA, and built an interactive Power BI dashboard with PostgreSQL queries to visualize KPIs, customer segments, product performance, and subscription trends.
-                    </p>
-                    <div class="project-tech">
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">SQL</span>
-                        <span class="tech-tag">PostgreSQL</span>
-                        <span class="tech-tag">Power BI</span>
-                        <span class="tech-tag">Pandas</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/vaibhavlaad/Customer-Shopping-Behavior-Analysis-" target="_blank" class="project-link">
-                            <i class="fab fa-github"></i> GitHub
-                        </a>
-                        <a href="#" class="project-link">
-                            <i class="fas fa-external-link-alt"></i> Demo
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Project 2 (Placeholder) -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <h3>Project Title</h3>
-                        <p class="project-date">MM/DD/YY – MM/DD/YY</p>
-                    </div>
-                    <p class="project-description">
-                        Add your project description here. Explain the problem you solved, methodologies used, and the impact of your analysis or model.
-                    </p>
-                    <div class="project-tech">
-                        <span class="tech-tag">Technology 1</span>
-                        <span class="tech-tag">Technology 2</span>
-                        <span class="tech-tag">Technology 3</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="#" class="project-link">
-                            <i class="fab fa-github"></i> GitHub
-                        </a>
-                        <a href="#" class="project-link">
-                            <i class="fas fa-external-link-alt"></i> Demo
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Project 3 (Placeholder) -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <h3>Project Title</h3>
-                        <p class="project-date">MM/DD/YY – MM/DD/YY</p>
-                    </div>
-                    <p class="project-description">
-                        Add your project description here. Explain the problem you solved, methodologies used, and the impact of your analysis or model.
-                    </p>
-                    <div class="project-tech">
-                        <span class="tech-tag">Technology 1</span>
-                        <span class="tech-tag">Technology 2</span>
-                        <span class="tech-tag">Technology 3</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="#" class="project-link">
-                            <i class="fab fa-github"></i> GitHub
-                        </a>
-                        <a href="#" class="project-link">
-                            <i class="fas fa-external-link-alt"></i> Demo
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Project 4 (Placeholder) -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <h3>Project Title</h3>
-                        <p class="project-date">MM/DD/YY – MM/DD/YY</p>
-                    </div>
-                    <p class="project-description">
-                        Add your project description here. Explain the problem you solved, methodologies used, and the impact of your analysis or model.
-                    </p>
-                    <div class="project-tech">
-                        <span class="tech-tag">Technology 1</span>
-                        <span class="tech-tag">Technology 2</span>
-                        <span class="tech-tag">Technology 3</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="#" class="project-link">
-                            <i class="fab fa-github"></i> GitHub
-                        </a>
-                        <a href="#" class="project-link">
-                            <i class="fas fa-external-link-alt"></i> Demo
-                        </a>
-                    </div>
-                </div>
-            </div>
+            <form class="glass form reveal" id="contactForm">
+                <label>Name<input type="text" name="name" required autocomplete="name"></label>
+                <label>Email<input type="email" name="email" required autocomplete="email"></label>
+                <label>Message<textarea name="message" rows="5" required></textarea></label>
+                <button class="btn btn-primary" type="submit">Send via email</button>
+                <p class="form-note" id="formNote" role="status">This opens your email app with the message pre-filled.</p>
+            </form>
         </div>
-    </section>
+    </div>
+</section>
+</main>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
-            
-            <div class="contact-content">
-                <div class="contact-info">
-                    <h3>Contact Information</h3>
-                    <div class="info-item">
-                        <i class="fas fa-phone"></i>
-                        <div>
-                            <p class="info-label">Phone</p>
-                            <p class="info-value"><a href="tel:+917249557472">+91 7249557472</a></p>
-                        </div>
-                    </div>
-                    <div class="info-item">
-                        <i class="fas fa-envelope"></i>
-                        <div>
-                            <p class="info-label">Email</p>
-                            <p class="info-value"><a href="mailto:ladvaibhav9977@gmail.com">ladvaibhav9977@gmail.com</a></p>
-                        </div>
-                    </div>
-                    <div class="info-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <div>
-                            <p class="info-label">Location</p>
-                            <p class="info-value">Kolhapur, Maharashtra, India</p>
-                        </div>
-                    </div>
+<footer class="footer">
+    <div class="wrap foot-inner">
+        <p>© <span id="year">2026</span> Vaibhav Lad · Kolhapur, India</p>
+        <a href="#home">Back to top ↑</a>
+    </div>
+</footer>
 
-                    <div class="social-links">
-                        <h4>Follow Me</h4>
-                        <div class="social-icons-large">
-                            <a href="https://github.com/vaibhavlaad" target="_blank" class="social-icon-large">
-                                <i class="fab fa-github"></i>
-                            </a>
-                            <a href="https://linkedin.com" target="_blank" class="social-icon-large">
-                                <i class="fab fa-linkedin"></i>
-                            </a>
-                            <a href="https://codechef.com" target="_blank" class="social-icon-large">
-                                <i class="fas fa-code"></i>
-                            </a>
-                            <a href="mailto:ladvaibhav9977@gmail.com" class="social-icon-large">
-                                <i class="fas fa-envelope"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <form class="contact-form" id="contactForm">
-                    <div class="form-group">
-                        <input type="text" placeholder="Your Name" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="email" placeholder="Your Email" required>
-                    </div>
-                    <div class="form-group">
-                        <textarea placeholder="Your Message" rows="5" required></textarea>
-                    </div>
-                    <button type="submit" class="submit-btn">Send Message</button>
-                </form>
-            </div>
-        </div>
-    </section>
-
-  
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2026 Vaibhav Lad. All rights reserved.</p>
-            <div class="footer-socials">
-                <a href="https://github.com/vaibhavlaad" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
-                <a href="https://linkedin.com" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                <a href="https://codechef.com" target="_blank" title="CodeChef"><i class="fas fa-code"></i></a>
-                <a href="mailto:ladvaibhav9977@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
-            </div>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
 </body>
 </html>
